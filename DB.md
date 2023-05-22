@@ -1,3 +1,8 @@
+# DB関連
+
+今は検討段階
+今後、随時編集していく
+
 ## Users (User Table)
 
 | Column       | Data Type      |
