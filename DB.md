@@ -16,30 +16,31 @@
 
 ## Threads (Thread Table)
 
-| Column       | Data Type      |
-|--------------|---------------|
-| ThreadID     | INT (Primary Key, AUTO_INCREMENT) |
-| Title        | VARCHAR(255)  |
-| PostDate     | DATETIME      |
-| UserID       | INT (Foreign Key, references UserID in Users table) |
-| Other Thread Information | Any data type (add as needed) |
+| Column                  | Data Type                            |
+|-------------------------|--------------------------------------|
+| ThreadID                | INT (Primary Key, AUTO_INCREMENT)     |
+| Title                   | VARCHAR(255)                         |
+| CreatedAt               | TIMESTAMP                            |
+| UpdatedAt               | TIMESTAMP                            |
+| UserID                  | INT (Foreign Key, references UserID in Users table) |
+| Content                 | LONGTEXT (or appropriate text type)            |
+| Language                | VARCHAR(2)                                    |
+| Views                   | INT                                           |
+| Likes                   | INT                                           |
+| Tags                    | VARCHAR(255) (or appropriate text type)        |
+| CategoryID              | INT (Foreign Key, references CategoryID in Categories table) |
+| ImageURL                | VARCHAR(255) (or appropriate text type) |
+| Other Thread Information | Any data type (add as needed)         |
 
 ## Comments (Comment Table)
 
-| Column       | Data Type      |
-|--------------|---------------|
-| CommentID    | INT (Primary Key, AUTO_INCREMENT) |
-| Body         | VARCHAR(255)  |
-| PostDate     | DATETIME      |
-| UserID       | INT (Foreign Key, references UserID in Users table) |
-| ThreadID     | INT (Foreign Key, references ThreadID in Threads table) |
+| Column       | Data Type                                   |
+|--------------|---------------------------------------------|
+| CommentID    | INT (Primary Key, AUTO_INCREMENT)            |
+| ThreadID     | INT (Foreign Key, references ThreadID in threads table) |
+| UserID       | INT (Foreign Key, references UserID in users table) |
+| Content      | TEXT                                        |
+| CreatedAt    | TIMESTAMP                                   |
+| UpdatedAt    | TIMESTAMP                                   |
 | Other Comment Information | Any data type (add as needed) |
 
-## Likes (Like Table)
-
-| Column       | Data Type      |
-|--------------|---------------|
-| LikeID       | INT (Primary Key, AUTO_INCREMENT) |
-| UserID       | INT (Foreign Key, references UserID in Users table) |
-| CommentID    | INT (Foreign Key, references CommentID in Comments table) |
-| Other Like Information | Any data type (add as needed) |
