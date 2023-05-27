@@ -42,5 +42,6 @@
 | Content      | TEXT                                        |
 | CreatedAt    | TIMESTAMP                                   |
 | UpdatedAt    | TIMESTAMP                                   |
+| Likes                   | INT  
 | Other Comment Information | Any data type (add as needed) |
 
